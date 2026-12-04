@@ -3,8 +3,8 @@
 class Greptile < Formula
   desc "AI code review from your terminal"
   homepage "https://greptile.com"
-  url "https://github.com/greptileai/cli/releases/download/v3.8.0/greptile.js"
-  sha256 "7cb36450be2a39ec0d53f463c80bc82ae170899582ff75c81f219b8535d173d9"
+  url "https://github.com/greptileai/cli/releases/download/v3.9.0/greptile.js"
+  sha256 "61e560f1d87ee5e286216ddd3af4dc36b682475664c1b7c3cb2129c9a3890427"
   license "MIT"
 
   depends_on "node"
